@@ -1,6 +1,10 @@
 # scdepth
 
-A CLI tool for sequencing depth and saturation analysis workflows.
+**Predict true molecular recovery and optimal sequencing depth from shallow single-cell & spatial pilot runs.**
+
+[![Bioinformatics](https://img.shields.io/badge/Bioinformatics-2026-blue)](https://doi.org/10.1093/bioinformatics/btag593)
+
+Standard sequencing saturation metrics (like Cell Ranger's *Sequencing Saturation*) cannot uniquely determine how many molecules you have actually recovered, because amplification heterogeneity skews the saturation curve. **`scdepth`** fits the **NB-Lib** zero-truncated negative binomial model to your pilot library to estimate true library complexity, amplification heterogeneity, and the exact sequencing depth required to hit your target molecular recovery.
 
 ## Requirements
  * Python ≥ 3.8
@@ -576,5 +580,24 @@ scdepth stability [options] <prefix>
 | `<prefix>_stability_summary.txt` | Summary statistics of the HVGS/KNN/clustering stability analyses |
 
 ---
+
+## Citation
+
+If you use `scdepth` in your research, please cite:
+
+> Wilson, G. W., Kalimuthu, S. N., & Yeung, J. C. (2026). Sequencing saturation does not uniquely determine molecular recovery in UMI transcriptomics. *Bioinformatics*, 42(8), btag593. https://doi.org/10.1093/bioinformatics/btag593
+
+```bibtex
+@article{wilson2026scdepth,
+  author  = {Wilson, Gavin W. and N Kalimuthu, Sangeetha. and Yeung, Jonathan C.},
+  title   = {Sequencing saturation does not uniquely determine molecular recovery in UMI transcriptomics},
+  journal = {Bioinformatics},
+  volume  = {42},
+  number  = {8},
+  pages   = {btag593},
+  year    = {2026},
+  doi     = {10.1093/bioinformatics/btag593}
+}
+```
 
 
