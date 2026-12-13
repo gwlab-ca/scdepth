@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use scdepth in your research, please cite our Bioinformatics paper."
+title: "scdepth"
+repository-code: "https://github.com/gwlab-ca/scdepth"
+authors:
+  - family-names: "Wilson"
+    given-names: "Gavin W."
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Wilson"
+      given-names: "Gavin W."
+    - family-names: "N Kalimuthu"
+      given-names: "Sangeetha"
+    - family-names: "Yeung"
+      given-names: "Jonathan C."
+  title: "Sequencing saturation does not uniquely determine molecular recovery in UMI transcriptomics"
+  journal: "Bioinformatics"
+  volume: 42
+  issue: 8
+  pages: "btag593"
+  year: 2026
+  doi: "10.1093/bioinformatics/btag593"
